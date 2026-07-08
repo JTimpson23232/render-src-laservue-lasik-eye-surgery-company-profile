@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laservue-lasik-eye-surgery-company-profile.onrender.com/sitemap.xml
